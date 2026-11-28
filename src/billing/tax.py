@@ -1,4 +1,4 @@
-RATES = {"IN": 0.18, "DE": 0.19, "FR": 0.20, "GB": 0.20, "US": 0.0, "JP": 0.10}
+RATES = {"IN": 0.18, "DE": 0.19, "FR": 0.20, "GB": 0.20, "US": 0.0, "JP": 0.10, "AU": 0.10}
 
 
 def rate_for(region: str) -> float:
