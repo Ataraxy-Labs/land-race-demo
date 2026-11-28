@@ -1,5 +1,5 @@
-from billing.tax import apply_tax
 from billing.invoices import checksum_invoices
+from billing.tax import apply_tax
 
 
 def test_eu_vat():
